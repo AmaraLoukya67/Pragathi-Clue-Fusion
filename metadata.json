@@ -1,0 +1,6 @@
+{
+  "name": "CLUE FUSION · STRIDES 2K27",
+  "description": "Pragati University PATHUB – STRIDES 2K27 CLUE FUSION technical gaming competition platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

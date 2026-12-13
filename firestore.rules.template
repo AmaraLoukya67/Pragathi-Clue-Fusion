@@ -1,0 +1,88 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isAdmin() {
+      return isSignedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    // 1. Students Collection (PII isolated to owner or admin)
+    match /students/{studentId} {
+      allow get: if isValidId(studentId) && (isAdmin() || (isSignedIn() && request.auth.uid == studentId));
+      allow list: if isAdmin();
+      allow create: if isValidId(studentId) && isSignedIn() && request.auth.uid == studentId
+        && request.resource.data.keys().hasAll(['fullName', 'rollNumber', 'branch', 'yearOfStudy', 'createdAt'])
+        && request.resource.data.keys().hasOnly(['fullName', 'rollNumber', 'branch', 'yearOfStudy', 'instructionsAccepted', 'createdAt'])
+        && request.resource.data.fullName is string && request.resource.data.fullName.size() >= 2 && request.resource.data.fullName.size() <= 80
+        && request.resource.data.rollNumber is string && request.resource.data.rollNumber.matches('^[A-Z0-9]{5,20}$')
+        && request.resource.data.createdAt == request.time;
+      allow update: if isValidId(studentId) && (isAdmin() || (
+        isSignedIn() && request.auth.uid == studentId
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['instructionsAccepted'])
+      ));
+      allow delete: if isAdmin();
+    }
+
+    // 2. Questions Collection (NEVER expose correctAnswer/acceptedAnswers to students!)
+    // Store public clue payload in /questions_public/{questionId} and answers in /questions/{questionId}
+    match /questions/{questionId} {
+      allow read, write: if isValidId(questionId) && isAdmin();
+    }
+
+    match /questions_public/{questionId} {
+      allow get, list: if isSignedIn();
+      allow write: if isValidId(questionId) && isAdmin();
+    }
+
+    // 3. Attempts Collection
+    match /attempts/{attemptId} {
+      allow get: if isValidId(attemptId) && (isAdmin() || (isSignedIn() && resource.data.studentId == request.auth.uid));
+      allow list: if isAdmin() || (isSignedIn() && resource.data.studentId == request.auth.uid);
+      allow create, update: if isValidId(attemptId) && isAdmin();
+      allow delete: if isAdmin();
+    }
+
+    // 4. Submissions Collection (Written/Evaluated via trusted backend or Cloud Functions)
+    match /submissions/{submissionId} {
+      allow get: if isValidId(submissionId) && (isAdmin() || (isSignedIn() && resource.data.studentId == request.auth.uid));
+      allow list: if isAdmin() || (isSignedIn() && resource.data.studentId == request.auth.uid);
+      allow write: if isValidId(submissionId) && isAdmin();
+    }
+
+    // 5. Results Collection (Readable by student only once eventSettings.resultsPublished == true)
+    match /results/{studentId} {
+      allow get: if isValidId(studentId) && (
+        isAdmin() || (
+          isSignedIn() && request.auth.uid == studentId
+          && get(/databases/$(database)/documents/eventSettings/live).data.resultsPublished == true
+        )
+      );
+      allow list: if isAdmin();
+      allow write: if isValidId(studentId) && isAdmin();
+    }
+
+    // 6. Admins Collection
+    match /admins/{adminId} {
+      allow get: if isValidId(adminId) && (isAdmin() || (isSignedIn() && request.auth.uid == adminId));
+      allow list, write: if false; // Managed via Firebase Console or Admin SDK only
+    }
+
+    // 7. Event Settings Collection
+    match /eventSettings/{docId} {
+      allow get: if isValidId(docId) && isSignedIn();
+      allow list, write: if isAdmin();
+    }
+  }
+}

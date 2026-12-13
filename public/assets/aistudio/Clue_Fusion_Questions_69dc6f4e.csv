@@ -1,0 +1,91 @@
+﻿Theme,Difficulty,Question Number,Question
+Theme 1 – Words to Words,Easy,1,Step • Instruction • Flowchart • Pseudocode
+Theme 1 – Words to Words,Easy,2,Zero • One • Bit • Byte
+Theme 1 – Words to Words,Easy,3,Voltage • Current • Resistance • Ohm
+Theme 1 – Words to Words,Easy,4,Rows • Columns • Elements • Grid
+Theme 1 – Words to Words,Easy,5,Input • Process • Output • Information
+Theme 1 – Words to Words,Moderate,6,Table • Record • Field • Query
+Theme 1 – Words to Words,Moderate,7,Derivative • Slope • Rate • Limit
+Theme 1 – Words to Words,Moderate,8,Sensor • Actuator • Controller • Automation
+Theme 1 – Words to Words,Moderate,9,Training • Model • Prediction • Dataset
+Theme 1 – Words to Words,Moderate,10,Source code • Translation • Syntax • Executable
+Theme 1 – Words to Words,Hard,11,Node • Edge • Vertex • Path
+Theme 1 – Words to Words,Hard,12,Feedback • Gain • Stability • Response
+Theme 1 – Words to Words,Hard,13,Neuron • Weight • Bias • Activation
+Theme 1 – Words to Words,Hard,14,Frequency • Amplitude • Phase • Spectrum
+Theme 1 – Words to Words,Hard,15,Cache • Hit • Miss • Locality
+Theme 2 – Emojis to Words,Easy,1,🧮 + ➕ + ➖ + ✖️
+Theme 2 – Emojis to Words,Easy,2,💡 + 🔋 + 🔌 + ⚡
+Theme 2 – Emojis to Words,Easy,3,🧪 + 🧫 + 🧬 + 🔬
+Theme 2 – Emojis to Words,Easy,4,🖥️ + ⌨️ + 🖱️ + 🖨️
+Theme 2 – Emojis to Words,Easy,5,📐 + 📏 + 📊 + 📈
+Theme 2 – Emojis to Words,Moderate,6,🤖 + 👁️ + 🧠 + 📷
+Theme 2 – Emojis to Words,Moderate,7,🔐 + 🛡️ + 🖥️ + 🕵️
+Theme 2 – Emojis to Words,Moderate,8,☁️ + 🌐 + 💾 + 🖥️
+Theme 2 – Emojis to Words,Moderate,9,🚦 + 🔴 + 🟡 + 🟢
+Theme 2 – Emojis to Words,Moderate,10,📡 + 📶 + 📻 + 🌐
+Theme 2 – Emojis to Words,Hard,11,🧠 + 🕸️ + 🔗 + 📚
+Theme 2 – Emojis to Words,Hard,12,🛰️ + 📍 + 🌍 + 🧭
+Theme 2 – Emojis to Words,Hard,13,🎛️ + 📉 + 📈 + 🔁
+Theme 2 – Emojis to Words,Hard,14,🧊 + 💧 + ♨️ + 🌡️
+Theme 2 – Emojis to Words,Hard,15,🧩 + 🔢 + 🔍 + 🧠
+Theme 3 – Riddles with Four Clues,Easy,1,"I help a computer receive information.
+I can be touched and used by a person.
+A keyboard and mouse are examples of me.
+I send data into a computer."
+Theme 3 – Riddles with Four Clues,Easy,2,"I am used to show the steps of a solution.
+I use shapes connected by arrows.
+A diamond can represent a decision.
+Programmers often draw me before writing code."
+Theme 3 – Riddles with Four Clues,Easy,3,"I can store electrical energy for a short time.
+I am found in many electronic circuits.
+I can charge and discharge.
+My value is measured in farads."
+Theme 3 – Riddles with Four Clues,Easy,4,"I describe how hot or cold something is.
+I can be measured in Celsius or Kelvin.
+A thermometer is used to measure me.
+I is an important quantity in thermodynamics."
+Theme 3 – Riddles with Four Clues,Easy,5,"I am a set of instructions written for a computer.
+I follow rules and syntax.
+Python and C are examples of languages used to create me.
+A computer executes me to perform tasks."
+Theme 3 – Riddles with Four Clues,Moderate,6,"I help find and correct mistakes in a program.
+A programmer may use breakpoints while doing me.
+I can involve checking variables step by step.
+My goal is to make the code work correctly."
+Theme 3 – Riddles with Four Clues,Moderate,7,"I can detect a change in the environment.
+I may measure light, heat, pressure or movement.
+I send readings to an electronic system.
+I am widely used in smart devices and robotics."
+Theme 3 – Riddles with Four Clues,Moderate,8,"I describe a condition where opposing effects balance.
+In mechanics, net force can be zero in this state.
+An object in this state has no acceleration.
+My name is often used in physics and chemistry."
+Theme 3 – Riddles with Four Clues,Moderate,9,"I allow two software applications to communicate.
+I define rules for requests and responses.
+Developers use me to connect services.
+My full name is Application Programming Interface."
+Theme 3 – Riddles with Four Clues,Moderate,10,"I am a way of arranging data in a program.
+I follow the Last In, First Out rule.
+Items are added and removed at the same end.
+Push and pop are my common operations."
+Theme 3 – Riddles with Four Clues,Hard,11,"I describe how a wave changes direction when it enters another medium.
+The wave changes speed during this process.
+A straw can appear bent in a glass of water because of me.
+Lenses use this principle to focus light."
+Theme 3 – Riddles with Four Clues,Hard,12,"I protect information by changing it into an unreadable form.
+A key is used in the process.
+The intended receiver can reverse the process with the correct key.
+I am important in secure digital communication."
+Theme 3 – Riddles with Four Clues,Hard,13,"I occur when a system responds strongly at a particular frequency.
+I can happen in mechanical, acoustic and electrical systems.
+My effect can increase the amplitude of vibration.
+Engineers consider me when designing bridges and circuits."
+Theme 3 – Riddles with Four Clues,Hard,14,"I am a measure of how much information a communication channel can carry.
+I is often expressed in bits per second.
+A higher value can support more data transfer per second.
+Network engineers use me when evaluating a connection."
+Theme 3 – Riddles with Four Clues,Hard,15,"I help a machine learn from examples without being explicitly programmed for every rule.
+I contain connected layers of artificial neurons.
+Training adjusts numerical parameters called weights.
+I am widely used in image and speech recognition."

@@ -1,0 +1,947 @@
+{
+  "students": [],
+  "questions": [
+    {
+      "id": "csv-words-to-words-1",
+      "questionNumber": 1,
+      "theme": "words-to-words",
+      "difficulty": "Easy",
+      "rawQuestion": "Step • Instruction • Flowchart • Pseudocode",
+      "clues": [
+        "Step",
+        "Instruction",
+        "Flowchart",
+        "Pseudocode"
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-words-to-words-2",
+      "questionNumber": 2,
+      "theme": "words-to-words",
+      "difficulty": "Easy",
+      "rawQuestion": "Zero • One • Bit • Byte",
+      "clues": [
+        "Zero",
+        "One",
+        "Bit",
+        "Byte"
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-words-to-words-3",
+      "questionNumber": 3,
+      "theme": "words-to-words",
+      "difficulty": "Easy",
+      "rawQuestion": "Voltage • Current • Resistance • Ohm",
+      "clues": [
+        "Voltage",
+        "Current",
+        "Resistance",
+        "Ohm"
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-words-to-words-4",
+      "questionNumber": 4,
+      "theme": "words-to-words",
+      "difficulty": "Easy",
+      "rawQuestion": "Rows • Columns • Elements • Grid",
+      "clues": [
+        "Rows",
+        "Columns",
+        "Elements",
+        "Grid"
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-words-to-words-5",
+      "questionNumber": 5,
+      "theme": "words-to-words",
+      "difficulty": "Easy",
+      "rawQuestion": "Input • Process • Output • Information",
+      "clues": [
+        "Input",
+        "Process",
+        "Output",
+        "Information"
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-words-to-words-6",
+      "questionNumber": 6,
+      "theme": "words-to-words",
+      "difficulty": "Moderate",
+      "rawQuestion": "Table • Record • Field • Query",
+      "clues": [
+        "Table",
+        "Record",
+        "Field",
+        "Query"
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-words-to-words-7",
+      "questionNumber": 7,
+      "theme": "words-to-words",
+      "difficulty": "Moderate",
+      "rawQuestion": "Derivative • Slope • Rate • Limit",
+      "clues": [
+        "Derivative",
+        "Slope",
+        "Rate",
+        "Limit"
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-words-to-words-8",
+      "questionNumber": 8,
+      "theme": "words-to-words",
+      "difficulty": "Moderate",
+      "rawQuestion": "Sensor • Actuator • Controller • Automation",
+      "clues": [
+        "Sensor",
+        "Actuator",
+        "Controller",
+        "Automation"
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-words-to-words-9",
+      "questionNumber": 9,
+      "theme": "words-to-words",
+      "difficulty": "Moderate",
+      "rawQuestion": "Training • Model • Prediction • Dataset",
+      "clues": [
+        "Training",
+        "Model",
+        "Prediction",
+        "Dataset"
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-words-to-words-10",
+      "questionNumber": 10,
+      "theme": "words-to-words",
+      "difficulty": "Moderate",
+      "rawQuestion": "Source code • Translation • Syntax • Executable",
+      "clues": [
+        "Source code",
+        "Translation",
+        "Syntax",
+        "Executable"
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-words-to-words-11",
+      "questionNumber": 11,
+      "theme": "words-to-words",
+      "difficulty": "Hard",
+      "rawQuestion": "Node • Edge • Vertex • Path",
+      "clues": [
+        "Node",
+        "Edge",
+        "Vertex",
+        "Path"
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-words-to-words-12",
+      "questionNumber": 12,
+      "theme": "words-to-words",
+      "difficulty": "Hard",
+      "rawQuestion": "Feedback • Gain • Stability • Response",
+      "clues": [
+        "Feedback",
+        "Gain",
+        "Stability",
+        "Response"
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-words-to-words-13",
+      "questionNumber": 13,
+      "theme": "words-to-words",
+      "difficulty": "Hard",
+      "rawQuestion": "Neuron • Weight • Bias • Activation",
+      "clues": [
+        "Neuron",
+        "Weight",
+        "Bias",
+        "Activation"
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-words-to-words-14",
+      "questionNumber": 14,
+      "theme": "words-to-words",
+      "difficulty": "Hard",
+      "rawQuestion": "Frequency • Amplitude • Phase • Spectrum",
+      "clues": [
+        "Frequency",
+        "Amplitude",
+        "Phase",
+        "Spectrum"
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-words-to-words-15",
+      "questionNumber": 15,
+      "theme": "words-to-words",
+      "difficulty": "Hard",
+      "rawQuestion": "Cache • Hit • Miss • Locality",
+      "clues": [
+        "Cache",
+        "Hit",
+        "Miss",
+        "Locality"
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-1",
+      "questionNumber": 1,
+      "theme": "emojis-to-words",
+      "difficulty": "Easy",
+      "rawQuestion": "🧮 + ➕ + ➖ + ✖️",
+      "clues": [
+        "🧮",
+        "➕",
+        "➖",
+        "✖️"
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-2",
+      "questionNumber": 2,
+      "theme": "emojis-to-words",
+      "difficulty": "Easy",
+      "rawQuestion": "💡 + 🔋 + 🔌 + ⚡",
+      "clues": [
+        "💡",
+        "🔋",
+        "🔌",
+        "⚡"
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-3",
+      "questionNumber": 3,
+      "theme": "emojis-to-words",
+      "difficulty": "Easy",
+      "rawQuestion": "🧪 + 🧫 + 🧬 + 🔬",
+      "clues": [
+        "🧪",
+        "🧫",
+        "🧬",
+        "🔬"
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-4",
+      "questionNumber": 4,
+      "theme": "emojis-to-words",
+      "difficulty": "Easy",
+      "rawQuestion": "🖥️ + ⌨️ + 🖱️ + 🖨️",
+      "clues": [
+        "🖥️",
+        "⌨️",
+        "🖱️",
+        "🖨️"
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-5",
+      "questionNumber": 5,
+      "theme": "emojis-to-words",
+      "difficulty": "Easy",
+      "rawQuestion": "📐 + 📏 + 📊 + 📈",
+      "clues": [
+        "📐",
+        "📏",
+        "📊",
+        "📈"
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-6",
+      "questionNumber": 6,
+      "theme": "emojis-to-words",
+      "difficulty": "Moderate",
+      "rawQuestion": "🤖 + 👁️ + 🧠 + 📷",
+      "clues": [
+        "🤖",
+        "👁️",
+        "🧠",
+        "📷"
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-7",
+      "questionNumber": 7,
+      "theme": "emojis-to-words",
+      "difficulty": "Moderate",
+      "rawQuestion": "🔐 + 🛡️ + 🖥️ + 🕵️",
+      "clues": [
+        "🔐",
+        "🛡️",
+        "🖥️",
+        "🕵️"
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-8",
+      "questionNumber": 8,
+      "theme": "emojis-to-words",
+      "difficulty": "Moderate",
+      "rawQuestion": "☁️ + 🌐 + 💾 + 🖥️",
+      "clues": [
+        "☁️",
+        "🌐",
+        "💾",
+        "🖥️"
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-9",
+      "questionNumber": 9,
+      "theme": "emojis-to-words",
+      "difficulty": "Moderate",
+      "rawQuestion": "🚦 + 🔴 + 🟡 + 🟢",
+      "clues": [
+        "🚦",
+        "🔴",
+        "🟡",
+        "🟢"
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-10",
+      "questionNumber": 10,
+      "theme": "emojis-to-words",
+      "difficulty": "Moderate",
+      "rawQuestion": "📡 + 📶 + 📻 + 🌐",
+      "clues": [
+        "📡",
+        "📶",
+        "📻",
+        "🌐"
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-11",
+      "questionNumber": 11,
+      "theme": "emojis-to-words",
+      "difficulty": "Hard",
+      "rawQuestion": "🧠 + 🕸️ + 🔗 + 📚",
+      "clues": [
+        "🧠",
+        "🕸️",
+        "🔗",
+        "📚"
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-12",
+      "questionNumber": 12,
+      "theme": "emojis-to-words",
+      "difficulty": "Hard",
+      "rawQuestion": "🛰️ + 📍 + 🌍 + 🧭",
+      "clues": [
+        "🛰️",
+        "📍",
+        "🌍",
+        "🧭"
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-13",
+      "questionNumber": 13,
+      "theme": "emojis-to-words",
+      "difficulty": "Hard",
+      "rawQuestion": "🎛️ + 📉 + 📈 + 🔁",
+      "clues": [
+        "🎛️",
+        "📉",
+        "📈",
+        "🔁"
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-14",
+      "questionNumber": 14,
+      "theme": "emojis-to-words",
+      "difficulty": "Hard",
+      "rawQuestion": "🧊 + 💧 + ♨️ + 🌡️",
+      "clues": [
+        "🧊",
+        "💧",
+        "♨️",
+        "🌡️"
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-emojis-to-words-15",
+      "questionNumber": 15,
+      "theme": "emojis-to-words",
+      "difficulty": "Hard",
+      "rawQuestion": "🧩 + 🔢 + 🔍 + 🧠",
+      "clues": [
+        "🧩",
+        "🔢",
+        "🔍",
+        "🧠"
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-1",
+      "questionNumber": 1,
+      "theme": "riddles-four-clues",
+      "difficulty": "Easy",
+      "rawQuestion": "I help a computer receive information.\nI can be touched and used by a person.\nA keyboard and mouse are examples of me.\nI send data into a computer.",
+      "clues": [
+        "I help a computer receive information.",
+        "I can be touched and used by a person.",
+        "A keyboard and mouse are examples of me.",
+        "I send data into a computer."
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-2",
+      "questionNumber": 2,
+      "theme": "riddles-four-clues",
+      "difficulty": "Easy",
+      "rawQuestion": "I am used to show the steps of a solution.\nI use shapes connected by arrows.\nA diamond can represent a decision.\nProgrammers often draw me before writing code.",
+      "clues": [
+        "I am used to show the steps of a solution.",
+        "I use shapes connected by arrows.",
+        "A diamond can represent a decision.",
+        "Programmers often draw me before writing code."
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-3",
+      "questionNumber": 3,
+      "theme": "riddles-four-clues",
+      "difficulty": "Easy",
+      "rawQuestion": "I can store electrical energy for a short time.\nI am found in many electronic circuits.\nI can charge and discharge.\nMy value is measured in farads.",
+      "clues": [
+        "I can store electrical energy for a short time.",
+        "I am found in many electronic circuits.",
+        "I can charge and discharge.",
+        "My value is measured in farads."
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-4",
+      "questionNumber": 4,
+      "theme": "riddles-four-clues",
+      "difficulty": "Easy",
+      "rawQuestion": "I describe how hot or cold something is.\nI can be measured in Celsius or Kelvin.\nA thermometer is used to measure me.\nI is an important quantity in thermodynamics.",
+      "clues": [
+        "I describe how hot or cold something is.",
+        "I can be measured in Celsius or Kelvin.",
+        "A thermometer is used to measure me.",
+        "I is an important quantity in thermodynamics."
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-5",
+      "questionNumber": 5,
+      "theme": "riddles-four-clues",
+      "difficulty": "Easy",
+      "rawQuestion": "I am a set of instructions written for a computer.\nI follow rules and syntax.\nPython and C are examples of languages used to create me.\nA computer executes me to perform tasks.",
+      "clues": [
+        "I am a set of instructions written for a computer.",
+        "I follow rules and syntax.",
+        "Python and C are examples of languages used to create me.",
+        "A computer executes me to perform tasks."
+      ],
+      "marks": 10,
+      "timeLimitSeconds": 45,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-6",
+      "questionNumber": 6,
+      "theme": "riddles-four-clues",
+      "difficulty": "Moderate",
+      "rawQuestion": "I help find and correct mistakes in a program.\nA programmer may use breakpoints while doing me.\nI can involve checking variables step by step.\nMy goal is to make the code work correctly.",
+      "clues": [
+        "I help find and correct mistakes in a program.",
+        "A programmer may use breakpoints while doing me.",
+        "I can involve checking variables step by step.",
+        "My goal is to make the code work correctly."
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-7",
+      "questionNumber": 7,
+      "theme": "riddles-four-clues",
+      "difficulty": "Moderate",
+      "rawQuestion": "I can detect a change in the environment.\nI may measure light, heat, pressure or movement.\nI send readings to an electronic system.\nI am widely used in smart devices and robotics.",
+      "clues": [
+        "I can detect a change in the environment.",
+        "I may measure light, heat, pressure or movement.",
+        "I send readings to an electronic system.",
+        "I am widely used in smart devices and robotics."
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-8",
+      "questionNumber": 8,
+      "theme": "riddles-four-clues",
+      "difficulty": "Moderate",
+      "rawQuestion": "I describe a condition where opposing effects balance.\nIn mechanics, net force can be zero in this state.\nAn object in this state has no acceleration.\nMy name is often used in physics and chemistry.",
+      "clues": [
+        "I describe a condition where opposing effects balance.",
+        "In mechanics, net force can be zero in this state.",
+        "An object in this state has no acceleration.",
+        "My name is often used in physics and chemistry."
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-9",
+      "questionNumber": 9,
+      "theme": "riddles-four-clues",
+      "difficulty": "Moderate",
+      "rawQuestion": "I allow two software applications to communicate.\nI define rules for requests and responses.\nDevelopers use me to connect services.\nMy full name is Application Programming Interface.",
+      "clues": [
+        "I allow two software applications to communicate.",
+        "I define rules for requests and responses.",
+        "Developers use me to connect services.",
+        "My full name is Application Programming Interface."
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-10",
+      "questionNumber": 10,
+      "theme": "riddles-four-clues",
+      "difficulty": "Moderate",
+      "rawQuestion": "I am a way of arranging data in a program.\nI follow the Last In, First Out rule.\nItems are added and removed at the same end.\nPush and pop are my common operations.",
+      "clues": [
+        "I am a way of arranging data in a program.",
+        "I follow the Last In, First Out rule.",
+        "Items are added and removed at the same end.",
+        "Push and pop are my common operations."
+      ],
+      "marks": 20,
+      "timeLimitSeconds": 60,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-11",
+      "questionNumber": 11,
+      "theme": "riddles-four-clues",
+      "difficulty": "Hard",
+      "rawQuestion": "I describe how a wave changes direction when it enters another medium.\nThe wave changes speed during this process.\nA straw can appear bent in a glass of water because of me.\nLenses use this principle to focus light.",
+      "clues": [
+        "I describe how a wave changes direction when it enters another medium.",
+        "The wave changes speed during this process.",
+        "A straw can appear bent in a glass of water because of me.",
+        "Lenses use this principle to focus light."
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-12",
+      "questionNumber": 12,
+      "theme": "riddles-four-clues",
+      "difficulty": "Hard",
+      "rawQuestion": "I protect information by changing it into an unreadable form.\nA key is used in the process.\nThe intended receiver can reverse the process with the correct key.\nI am important in secure digital communication.",
+      "clues": [
+        "I protect information by changing it into an unreadable form.",
+        "A key is used in the process.",
+        "The intended receiver can reverse the process with the correct key.",
+        "I am important in secure digital communication."
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-13",
+      "questionNumber": 13,
+      "theme": "riddles-four-clues",
+      "difficulty": "Hard",
+      "rawQuestion": "I occur when a system responds strongly at a particular frequency.\nI can happen in mechanical, acoustic and electrical systems.\nMy effect can increase the amplitude of vibration.\nEngineers consider me when designing bridges and circuits.",
+      "clues": [
+        "I occur when a system responds strongly at a particular frequency.",
+        "I can happen in mechanical, acoustic and electrical systems.",
+        "My effect can increase the amplitude of vibration.",
+        "Engineers consider me when designing bridges and circuits."
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-14",
+      "questionNumber": 14,
+      "theme": "riddles-four-clues",
+      "difficulty": "Hard",
+      "rawQuestion": "I am a measure of how much information a communication channel can carry.\nI is often expressed in bits per second.\nA higher value can support more data transfer per second.\nNetwork engineers use me when evaluating a connection.",
+      "clues": [
+        "I am a measure of how much information a communication channel can carry.",
+        "I is often expressed in bits per second.",
+        "A higher value can support more data transfer per second.",
+        "Network engineers use me when evaluating a connection."
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    },
+    {
+      "id": "csv-riddles-four-clues-15",
+      "questionNumber": 15,
+      "theme": "riddles-four-clues",
+      "difficulty": "Hard",
+      "rawQuestion": "I help a machine learn from examples without being explicitly programmed for every rule.\nI contain connected layers of artificial neurons.\nTraining adjusts numerical parameters called weights.\nI am widely used in image and speech recognition.",
+      "clues": [
+        "I help a machine learn from examples without being explicitly programmed for every rule.",
+        "I contain connected layers of artificial neurons.",
+        "Training adjusts numerical parameters called weights.",
+        "I am widely used in image and speech recognition."
+      ],
+      "marks": 30,
+      "timeLimitSeconds": 75,
+      "topic": "",
+      "correctAnswer": "",
+      "acceptedAnswers": [],
+      "createdAt": "2026-12-13T09:00:38.815Z",
+      "updatedAt": "2026-12-13T08:55:16.455Z"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "live-att-d59ae675-f36f-47a7-a641-b91c7090b958",
+      "studentId": "live-stu-ca4f3ff8-e4cc-4623-aca7-a1a1818065ac",
+      "theme": "words-to-words",
+      "questionIds": [
+        "csv-words-to-words-1",
+        "csv-words-to-words-2",
+        "csv-words-to-words-3",
+        "csv-words-to-words-4",
+        "csv-words-to-words-5",
+        "csv-words-to-words-6",
+        "csv-words-to-words-7",
+        "csv-words-to-words-8",
+        "csv-words-to-words-9",
+        "csv-words-to-words-10",
+        "csv-words-to-words-11",
+        "csv-words-to-words-12",
+        "csv-words-to-words-13",
+        "csv-words-to-words-14",
+        "csv-words-to-words-15"
+      ],
+      "currentIndex": 0,
+      "questionStartedAt": "2026-12-13T09:01:16.975Z",
+      "questionExpiresAt": null,
+      "status": "in_progress",
+      "startedAt": "2026-12-13T09:01:16.975Z",
+      "completedAt": null
+    }
+  ],
+  "submissions": [],
+  "admins": [],
+  "settings": {
+    "competitionStatus": "active",
+    "themeOrderMode": "free",
+    "resultsPublished": false,
+    "tieBreakerByTime": true,
+    "requireAccessCode": false,
+    "liveAccessCode": "PRAGATI2K27",
+    "demoAccessCode": "STRIDES2K27-DEMO",
+    "updatedAt": "2026-12-13T08:15:51.863Z"
+  }
+}
